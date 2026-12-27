@@ -7,9 +7,8 @@ export const profile = {
   email: "nizudin120@gmail.com",
   github: "https://github.com/ItsNizamuddin",
   linkedin: "https://www.linkedin.com/in/nizam-uddin-457377191/",
-  // Put your résumé PDF in /public (e.g. public/Nizamuddin_Resume.pdf) and set the path here.
-  // While this is null, the "Download résumé" buttons stay hidden.
-  resume: null as string | null,
+  // Résumé PDF served from /public (a copy without the phone number). Set to null to hide the buttons.
+  resume: "/Nizamuddin_Resume.pdf" as string | null,
   openToWork: true,
   intro:
     "I'm a full-stack developer in Bengaluru with 2+ years on production SaaS. I design the database schema, write the Node.js APIs and build the React/Next.js screens on top of them.",
